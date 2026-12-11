@@ -679,7 +679,7 @@ function comparar(A,L,PEND){
       '<select data-f="y" aria-label="Ano">'+(isC?'<option value=""'+(s.y==null?' selected':'')+'>Ano…</option>':'')+anos.map(y=>'<option'+(y===s.y?' selected':'')+'>'+y+'</option>').join('')+'</select>'+
       (it?'<select data-f="i" aria-label="Item">'+it.map(o=>'<option value="'+o[0]+'"'+(o[0]===s.i?' selected':'')+'>'+o[1]+'</option>').join('')+'</select>':''))+'</div>';
   };
-  A.insertAdjacentHTML('beforeend','<section id="cmp" class="per"><div class="ph"><div><h2 class="h2">Comparar períodos</h2><p>Escolha dois períodos (por exemplo, o mesmo mês em anos diferentes). O A é comparado com o B, que é a base: as diferenças mostram quanto A ficou acima ou abaixo de B. Se precisar, adicione um 3º período (C) e filtre por clientes.</p></div></div>'+
+  A.insertAdjacentHTML('beforeend','<section id="cmp" class="per">'+
    '<div class="pbar" id="cmpQ"><span class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.07em">Atalhos</span><div class="seg"><button type="button" data-q="mes-ano">mês × mesmo mês do ano anterior</button><button type="button" data-q="mes-mes">mês × mês anterior</button><button type="button" data-q="tri-ano">trimestre × ano anterior</button><button type="button" data-q="ytd">ano até a data × ano anterior</button></div></div>'+
    '<div class="pbar" id="cmpSel"></div><div class="pbar" id="cmpFlt"></div><div id="cmpBody"></div></section>');
   const selBox=$('#cmpSel'),body=$('#cmpBody'),fltBox=$('#cmpFlt');
